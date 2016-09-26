@@ -4,8 +4,8 @@
 * [Configuration Nouvelle Odroid](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-d'une-nouvelle-odroid)
 * [Configuration Serveur](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-du-Serveur)
 * [Observation-des-processus](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Observation-des-processus)
-* [architecture-des-noeuds-sur-les-robots](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/architecture-des-noeuds-sur-les-robots
-)
+* [architecture-des-noeuds-sur-les-robots](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/architecture-des-noeuds-sur-les-robots)
+* [architecture-des-noeuds-sur-serveur](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/architecture-des-noeuds-sur-serveur)
 
 https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/architecture-des-noeuds-sur-les-robots
 
