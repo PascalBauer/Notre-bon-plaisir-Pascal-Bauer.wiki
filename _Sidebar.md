@@ -1,7 +1,7 @@
 # WIP WILSON
 ### Configuration
 * [Configuration de base Odroid](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-de-base-Odroid)
-* [Configuration Nouvelle Odroid](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-Nouvelle-Odroid)
+* [Configuration Nouvelle Odroid](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-d'une-nouvelle-odroid)
 * [Configuration Serveur](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-du-Serveur)
 
 ### Etudes
