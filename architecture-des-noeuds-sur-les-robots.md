@@ -1,4 +1,4 @@
-## Topic :   /robotxx/cmd_vel
+# Topic :   /robotxx/cmd_vel
 
 ### donne : Les vitesses linéaires et angulaires en mètres  par seconde et  en radiant par secondes
 
@@ -20,7 +20,7 @@
 
 
 
-## Noeud:   /robotxx/MD25
+# Noeud:   /robotxx/MD25
 
 ### actions : Transforme les vitesses en énergie donnée au moteurs sur une échelle de  à 256, avec pour 0 la valeur 125 et les vitesses les plus grandes dans un sens et dans l'autre 0 et 256
 
