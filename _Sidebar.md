@@ -1,34 +1,34 @@
 # WIP WILSON
 ## Configuration
-* [Configuration de base Odroid](https://github.com/digitalarti/notre_bon_plaisir/wiki/Configuration-de-base-Odroid)
-* [Configuration Nouvelle Odroid](https://github.com/digitalarti/notre_bon_plaisir/wiki/Configuration-Nouvelle-Odroid)
-* [Configuration Serveur](https://github.com/digitalarti/notre_bon_plaisir/wiki/Configuration-Serveur)
+* [Configuration de base Odroid](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-de-base-Odroid)
+* [Configuration Nouvelle Odroid](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-Nouvelle-Odroid)
+* [Configuration Serveur](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-Serveur)
 
 ### Etudes
-* [Dimensionnement mécanique du robot](https://github.com/digitalarti/notre_bon_plaisir/wiki/Dimensionnement-m%C3%A9canique-du-robot)
-* [Dimensionnement électrique du robot](https://github.com/digitalarti/notre_bon_plaisir/wiki/Dimensionnement-%C3%A9lectrique-du-robot)
+* [Dimensionnement mécanique du robot](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Dimensionnement-m%C3%A9canique-du-robot)
+* [Dimensionnement électrique du robot](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Dimensionnement-%C3%A9lectrique-du-robot)
 
 ### ROS
-* [Evironnement de simulation 2D](https://github.com/digitalarti/notre_bon_plaisir/wiki/Evironnement-de-simulation-2D)
-* [Migration ros hydro problèmes rencontrés](https://github.com/digitalarti/notre_bon_plaisir/wiki/Migration-ros-hydro-probl%C3%A8mes-rencontr%C3%A9s)
+* [Evironnement de simulation 2D](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Evironnement-de-simulation-2D)
+* [Migration ros hydro problèmes rencontrés](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Migration-ros-hydro-probl%C3%A8mes-rencontr%C3%A9s)
 
 ### Hardware
-* [Fabrication d'un robot](https://github.com/digitalarti/notre_bon_plaisir/wiki/Fabrication-d'un-robot)
-* [Liste du matériel](https://github.com/digitalarti/notre_bon_plaisir/wiki/Liste-du-mat%C3%A9riel)
-* [Matériel nécessaire pour 5 robots](https://github.com/digitalarti/notre_bon_plaisir/wiki/Mat%C3%A9riel-n%C3%A9cessaire-pour-5-robots)
-* [Matériel pour test 1er robot à la cité des sciences](https://github.com/digitalarti/notre_bon_plaisir/wiki/Mat%C3%A9riel-pour-test-1er-robot-%C3%A0-la-cit%C3%A9-des-sciences)
+* [Fabrication d'un robot](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Fabrication-d'un-robot)
+* [Liste du matériel](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Liste-du-mat%C3%A9riel)
+* [Matériel nécessaire pour 5 robots](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Mat%C3%A9riel-n%C3%A9cessaire-pour-5-robots)
+* [Matériel pour test 1er robot à la cité des sciences](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Mat%C3%A9riel-pour-test-1er-robot-%C3%A0-la-cit%C3%A9-des-sciences)
 
 ### Lidar
-* [Package Obstacle_Laserscan](https://github.com/digitalarti/notre_bon_plaisir/wiki/Package-Obstacle_Laserscan)
+* [Package Obstacle_Laserscan](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Package-Obstacle_Laserscan)
 
 ### Localisation / déplacements
-* [Test commande en vitesse linéaire](https://github.com/digitalarti/notre_bon_plaisir/wiki/Test-commande-en-vitesse-lin%C3%A9aire)
-* [Test localisation second robot](https://github.com/digitalarti/notre_bon_plaisir/wiki/Test-localisation-second-robot)
-* [Path Finding](https://github.com/digitalarti/notre_bon_plaisir/wiki/Path-Finding)
+* [Test commande en vitesse linéaire](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Test-commande-en-vitesse-lin%C3%A9aire)
+* [Test localisation second robot](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Test-localisation-second-robot)
+* [Path Finding](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Path-Finding)
 
 # WIP OLIVIER
 ## Commandes de démarrage
-* [Lancement des applications et de l'installation](https://github.com/digitalarti/notre_bon_plaisir/wiki/Lancement-des-applications-et-de-l'installation)
+* [Lancement des applications et de l'installation](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Lancement-des-applications-et-de-l'installation)
 
 ## Manuel utilisateur
 * [Guide d'utilisation: Contexte](https://github.com/digitalarti/notre_bon_plaisir/wiki/Guide-d'utilisation:-Contexte)
