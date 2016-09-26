@@ -45,6 +45,39 @@ Mot de passe = password
 Ping sur robots pour vérifier la connexion : ping 192.168.1.2xx
 Numérotation des robots est décalé +1 par raport à l'adresse exp : robot 3 = 192.168.1.202
 
+##erreure
+ 1- : Ros cannot connec to the robot
+---------------------------------------------------------------------------------------
+remote[192.168.1.202-0]: failed to launch on robot02:
+
+[ERROR] [ /robot02 ]: 
+
+[ERROR] [ /robot02 ]: 192.168.1.202 is not in your SSH known_hosts file.
+
+[ERROR] [ /robot02 ]: 
+
+[ERROR] [ /robot02 ]: Please manually:
+
+[ERROR] [ /robot02 ]:   ssh odroid@192.168.1.202
+
+[ERROR] [ /robot02 ]: 
+
+[ERROR] [ /robot02 ]: then try roslaunching again.
+
+[ERROR] [ /robot02 ]: 
+
+[ERROR] [ /robot02 ]: If you wish to configure roslaunch to automatically recognize unknown
+
+[ERROR] [ /robot02 ]: hosts, please set the environment variable ROSLAUNCH_SSH_UNKNOWN=1
+
+[ERROR] [ /robot02 ]: 
+
+[ERROR] [ /robot02 ]: 
+---------------------------------------------------------------------------------------
+
+===>  Add the tobot's ip to the known hots file:
+
+ssh-keyscan -t rsa 192.168.1.202 >> $HOME/.ssh/known_hosts
 ```
 ###3.2 NTP
 Le package [`ntp`](http://doc.ubuntu-fr.org/ntp) permet de synchroniser l'horloge de l'Odroid avec l'horloge du serveur.
