@@ -78,13 +78,13 @@ remote[192.168.1.202-0]: failed to launch on robot02:
 Solution:  Add the robot's ip to the known hots file:
 
 ssh-keyscan -t rsa 192.168.1.202 >> $HOME/.ssh/known_hosts
-
 ```
+
 ###3.2 NTP
 Le package [`ntp`](http://doc.ubuntu-fr.org/ntp) permet de synchroniser l'horloge de l'Odroid avec l'horloge du serveur.
 Pour cela éditer le fichier `/etc/ntp.conf` et ajouter les lignes suivantes : 
-
 ```
+
 listen on 192.168.150.1
 
 server 192.168.150.1
