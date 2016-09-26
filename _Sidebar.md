@@ -3,7 +3,7 @@
 * [Configuration de base Odroid](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-de-base-d'une-Odroid)
 * [Configuration Nouvelle Odroid](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-d'une-nouvelle-odroid)
 * [Configuration Serveur](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-du-Serveur)
-* [Configuration Serveur](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Observation-des-processus)
+* [Observation-des-processus](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Observation-des-processus)
 
 
 ### Etudes
