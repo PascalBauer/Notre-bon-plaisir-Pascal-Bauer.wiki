@@ -45,7 +45,8 @@ Mot de passe = password
 Ping sur robots pour vérifier la connexion : ping 192.168.1.2xx
 Numérotation des robots est décalé +1 par raport à l'adresse exp : robot 3 = 192.168.1.202
 
-##erreure
+##erreur
+
  Ros cannot connec to the robot
 ---------------------------------------------------------------------------------------
 remote[192.168.1.202-0]: failed to launch on robot02:
@@ -73,7 +74,6 @@ remote[192.168.1.202-0]: failed to launch on robot02:
 [ERROR] [ /robot02 ]: 
 
 [ERROR] [ /robot02 ]: 
----------------------------------------------------------------------------------------
 
 Solution:  Add the robot's ip to the known hots file:
 
