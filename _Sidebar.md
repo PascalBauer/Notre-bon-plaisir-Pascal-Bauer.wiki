@@ -6,6 +6,7 @@
 * [Observation-des-processus](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Observation-des-processus)
 * [architecture-des-noeuds-sur-les-robots](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/architecture-des-noeuds-sur-les-robots)
 * [architecture-des-noeuds-sur-serveur](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/architecture-des-noeuds-sur-serveur)
+* [situation-des-executables-et-organisation-du-demarage](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/situation-des-executables-et-organisation-du-demarage)
 
 
 ### Etudes
