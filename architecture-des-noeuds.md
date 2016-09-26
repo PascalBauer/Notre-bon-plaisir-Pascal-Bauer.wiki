@@ -9,7 +9,7 @@
 
 /robotxx/path_follower_chorégraphic
 
-/robotxx/robot_manager
+/robotxx/robot_manager....................depuis les info de front_obstacle et de freeze
 
 /robotxx/path_follower
 
