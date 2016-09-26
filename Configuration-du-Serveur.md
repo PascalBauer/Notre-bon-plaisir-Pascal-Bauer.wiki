@@ -49,6 +49,7 @@ Numérotation des robots est décalé +1 par raport à l'adresse exp : robot 3 
  Ros cannot connec to the robot
 ---------------------------------------------------------------------------------------
 remote[192.168.1.202-0]: failed to launch on robot02:
+
 [ERROR] [ /robot02 ]: 
 
 [ERROR] [ /robot02 ]: 192.168.1.202 is not in your SSH known_hosts file.
@@ -74,9 +75,10 @@ remote[192.168.1.202-0]: failed to launch on robot02:
 [ERROR] [ /robot02 ]: 
 ---------------------------------------------------------------------------------------
 
-===>  Add the tobot's ip to the known hots file:
+Solution:  Add the robot's ip to the known hots file:
 
 ssh-keyscan -t rsa 192.168.1.202 >> $HOME/.ssh/known_hosts
+
 ```
 ###3.2 NTP
 Le package [`ntp`](http://doc.ubuntu-fr.org/ntp) permet de synchroniser l'horloge de l'Odroid avec l'horloge du serveur.
