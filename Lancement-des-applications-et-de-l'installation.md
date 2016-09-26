@@ -100,3 +100,5 @@ identifiants du robot en paramètre
 Dans ubuntu, lancer l'application *Applications au démarrage* et ajouter la commande
 
 `terminator -m -e "export PS1='\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\u@\h:\w\$';source /home/artlab/.bashrc;/opt/ros/hydro/bin/rosrun installation_manager __init__.py"`
+
+(Le contenu de run_installation est vérifiable en faisant modifier, en sélectionnant et copiant le texte dans un éditeur.)
