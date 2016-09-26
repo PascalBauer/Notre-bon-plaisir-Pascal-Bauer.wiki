@@ -7,7 +7,6 @@
 * [architecture-des-noeuds-sur-les-robots](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/architecture-des-noeuds-sur-les-robots)
 * [architecture-des-noeuds-sur-serveur](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/architecture-des-noeuds-sur-serveur)
 
-https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/architecture-des-noeuds-sur-les-robots
 
 ### Etudes
 * [Dimensionnement mécanique du robot](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Dimensionnement-m%C3%A9canique-du-robot)
