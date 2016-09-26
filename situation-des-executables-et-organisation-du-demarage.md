@@ -19,3 +19,6 @@ puis
 
 ou l'on voi tous les noeuds s'ouvrir
 
+/home/artlab/catkin_ws/src/robot/launch/robot_hardware.launch   lancé par init_robot.launch   charge MD et rplidar
+
+IP du serveur est 151
