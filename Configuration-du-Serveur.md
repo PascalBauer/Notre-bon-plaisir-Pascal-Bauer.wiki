@@ -46,10 +46,9 @@ Ping sur robots pour vérifier la connexion : ping 192.168.1.2xx
 Numérotation des robots est décalé +1 par raport à l'adresse exp : robot 3 = 192.168.1.202
 
 ##erreure
- 1- : Ros cannot connec to the robot
+ Ros cannot connec to the robot
 ---------------------------------------------------------------------------------------
 remote[192.168.1.202-0]: failed to launch on robot02:
-
 [ERROR] [ /robot02 ]: 
 
 [ERROR] [ /robot02 ]: 192.168.1.202 is not in your SSH known_hosts file.
