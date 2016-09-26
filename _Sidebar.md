@@ -2,7 +2,7 @@
 ### Configuration
 * [Configuration de base Odroid](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-de-base-Odroid)
 * [Configuration Nouvelle Odroid](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-Nouvelle-Odroid)
-* [Configuration Serveur](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-Serveur)
+* [Configuration Serveur](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Configuration-du-Serveur)
 
 ### Etudes
 * [Dimensionnement mécanique du robot](https://github.com/PascalBauer/Notre-bon-plaisir-Pascal-Bauer/wiki/Dimensionnement-m%C3%A9canique-du-robot)
