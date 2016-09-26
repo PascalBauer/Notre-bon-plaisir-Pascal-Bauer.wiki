@@ -34,7 +34,7 @@ export ROS_IP=192.168.150.1
 ```	
 
 ## 3. Configuration réseau
-###3.1 Configurer le WiFi
+### 3.1 Configurer le WiFi
  Connexion au travers du routeur Netgear:
 Vérification sur la page de netgear dans le navigateur en tapant l'adresse: 192.168.1.1
 
@@ -45,7 +45,7 @@ Mot de passe = password
 Ping sur robots pour vérifier la connexion : ping 192.168.1.2xx
 Numérotation des robots est décalé +1 par raport à l'adresse exp : robot 3 = 192.168.1.202
 
-##erreur
+## erreur
 
  Ros cannot connec to the robot
 ---------------------------------------------------------------------------------------
@@ -80,7 +80,7 @@ Solution:  Add the robot's ip to the known hots file:
 ssh-keyscan -t rsa 192.168.1.202 >> $HOME/.ssh/known_hosts
 ```
 
-###3.2 NTP
+### 3.2 NTP
 
 Le package [`ntp`](http://doc.ubuntu-fr.org/ntp) permet de synchroniser l'horloge de l'Odroid avec l'horloge du serveur.
 Pour cela éditer le fichier `/etc/ntp.conf` et ajouter les lignes suivantes : 
@@ -93,10 +93,10 @@ server 192.168.150.1
 disable auth
 broadcastclient
 ```
-###3.3 Fichiers Host
+### 3.3 Fichiers Host
 La procédure est identique à celle effectuer lors de la configuration d'une nouvelle odroid : [lien](https://github.com/digitalarti/notre_bon_plaisir/wiki/Configuration-Nouvelle-Odroid#3-configuration-de-lenvironnement)
 
-###3.4 ssh-key
+### 3.4 ssh-key
  La procédure est identique à celle effectuer lors de la configuration d'une nouvelle odroid : [lien](https://github.com/digitalarti/notre_bon_plaisir/wiki/Configuration-Nouvelle-Odroid#4-configuration-du-ssh)
 
 
