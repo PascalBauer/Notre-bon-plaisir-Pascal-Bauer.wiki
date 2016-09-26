@@ -1,9 +1,9 @@
 ## Topic :   /robotxx/cmd_vel
 
-donne : Les vitesses linéaires et angulaires en mètres  par seconde et  en radiant par secondes
+### donne : Les vitesses linéaires et angulaires en mètres  par seconde et  en radiant par secondes
 
 
-Ecrit part :
+### Ecrit part :
 
 /robotxx/rplidar_watche_dog
 
@@ -14,6 +14,6 @@ Ecrit part :
 /robotxx/path_follower
 
 
-Lu part :
+### Lu part :
 
 /robotxx/MD25
